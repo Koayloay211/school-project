@@ -1,0 +1,682 @@
+
+    
+    /* Style EVERY element on the page */
+    * {
+      margin: 0;           
+      padding: 0;         
+      box-sizing: border-box; 
+    }
+
+    /* Style the <body> tag — affects the whole page */
+    body {
+      font-family: Arial, sans-serif; /* the font used everywhere */
+      font-size: 16px;
+      color: #222222;           
+      background-color: #ffffff; 
+      line-height: 1.6;         
+    }
+
+    /* Style all links <a> */
+    a {
+      color: #c0392b;      
+      text-decoration: none; 
+    }
+    a:hover {
+      text-decoration: underline; 
+    }
+
+
+    nav {
+      background-color: #ffffff;
+      border-bottom: 2px solid #dddddd;
+      padding: 0 30px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between; 
+      position: sticky; 
+      top: 0;
+      z-index: 10; /* sits above other content */
+    }
+
+    /* The "LifeLine" brand name */
+    nav .brand {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #c0392b;
+    }
+
+    /* The row of nav links — ul list */
+    nav ul {
+      list-style: none; /* removes bullet points */
+      display: flex;
+      gap: 24px; /* space between each link */
+    }
+
+    nav ul a {
+      color: #333333;
+      font-size: 0.95rem;
+    }
+    nav ul a:hover {
+      color: #c0392b;
+      text-decoration: none;
+    }
+
+    /* The red emergency button */
+    nav .emergency-btn {
+      background-color: #c0392b;
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    nav .emergency-btn:hover {
+      background-color: #a93226;
+      text-decoration: none;
+    }
+
+
+    /* 
+       ALERT BAR
+       The red banner that shows urgent blood requests.
+    */
+    .alert-bar {
+      background-color: #c0392b;
+      color: #ffffff;
+      padding: 10px 30px;
+      font-size: 0.9rem;
+    }
+
+    /* The small "O-" or "A+" labels inside the alert bar */
+    .alert-bar .tag {
+      background-color: #ffffff;
+      color: #c0392b;
+      font-weight: bold;
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+    }
+
+
+    /* 
+       HERO SECTION  (#home)
+       The big banner at the top with a background photo.
+    */
+    #home {
+      background-image: url('https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=1600&q=80');
+      background-size: cover;       
+      background-position: center; 
+      background-color: #7a0000;    
+      color: #ffffff;
+      padding: 100px 30px;
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+
+    #home p {
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+      max-width: 600px;
+      margin-left: auto;  
+      margin-right: auto;
+    }
+
+    /* The two buttons in the hero */
+    #home .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap; /* stack on small screens */
+    }
+
+    /* Solid red button */
+    .btn-red {
+      background-color: #c0392b;
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      display: inline-block;
+    }
+    .btn-red:hover {
+      background-color: #a93226;
+      text-decoration: none;
+    }
+
+    /* Outlined (transparent) button */
+    .btn-outline {
+      background-color: transparent;
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: 2px solid #ffffff;
+      display: inline-block;
+    }
+    .btn-outline:hover {
+      background-color: rgba(255,255,255,0.15);
+      text-decoration: none;
+    }
+
+
+    /* 
+       STATS ROW
+       Four numbers below the hero.
+    */
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      border-bottom: 2px solid #eeeeee;
+    }
+
+    .stats-row .stat {
+      text-align: center;
+      padding: 28px 40px;
+      border-right: 1px solid #eeeeee;
+    }
+    .stats-row .stat:last-child {
+      border-right: none;
+    }
+
+    .stats-row .big-number {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #c0392b;
+    }
+
+    .stats-row .label {
+      font-size: 0.88rem;
+      color: #666666;
+      margin-top: 4px;
+    }
+
+
+    /*  
+      SECTION  (reused across the page) A centred content block with padding.
+    */
+    section {
+      padding: 60px 30px;
+      max-width: 960px;
+      margin: 0 auto; 
+    }
+
+    /*
+       Some sections have a grey background.
+       We wrap those in a div with class "grey-bg"
+     */
+    .grey-bg {
+      background-color: #f8f8f8;
+    }
+
+    /* Small red uppercase label above headings */
+    .section-tag {
+      font-size: 0.78rem;
+      font-weight: bold;
+      color: #c0392b;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #111111;
+    }
+
+    section .intro {
+      color: #555555;
+      margin-bottom: 36px;
+      max-width: 560px;
+    }
+
+
+    /* 
+       STEP CARDS  (How It Works)
+       Four cards in a row showing the 4 steps.
+     */
+    .steps {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .steps .card {
+      flex: 1;               /* each card grows to fill the row */
+      min-width: 180px;
+      background-color: #ffffff;
+      border: 1.5px solid #dddddd;
+      border-radius: 10px;
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    /* The round red number circle */
+    .steps .card .circle {
+      display: inline-block;
+      width: 44px;
+      height: 44px;
+      line-height: 44px;    
+      border-radius: 50%;   
+      background-color: #c0392b;
+      color: #ffffff;
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .steps .card h4 {
+      margin-bottom: 8px;
+    }
+
+    .steps .card p {
+      font-size: 0.9rem;
+      color: #555555;
+    }
+
+
+    /* 
+       STORY CARDS  (Testimonials)
+    */
+    .stories {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .stories .card {
+      flex: 1;
+      min-width: 240px;
+      border: 1.5px solid #dddddd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Coloured stripe at the top of each story card */
+    .stories .card .stripe {
+      height: 8px;
+      background-color: #c0392b;
+    }
+
+    .stories .card .body {
+      padding: 24px;
+    }
+
+    .stories .card .quote {
+      font-style: italic;
+      color: #333333;
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .stories .card .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Round circle with the person's initials */
+    .stories .card .initials {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: #c0392b;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 0.72rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stories .card .name {
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .stories .card .role {
+      font-size: 0.8rem;
+      color: #777777;
+    }
+
+    /* The "Donor of the Month" red box */
+    .spotlight {
+      background-color: #c0392b;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 32px;
+      margin-top: 40px;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .spotlight .crown {
+      font-size: 2.5rem;
+    }
+
+    .spotlight h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+
+    .spotlight p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+
+    /*  FORMS  (Donate + Request Blood) */
+
+    /* The background area around each form */
+    .form-area {
+      background-color: #f8f8f8;
+      padding: 60px 30px;
+    }
+
+    /* The white card that the form sits inside */
+    .form-card {
+      max-width: 680px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1.5px solid #dddddd;
+      border-radius: 12px;
+      padding: 40px;
+    }
+
+    .form-card h2 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .form-card .subtitle {
+      color: #666666;
+      margin-bottom: 28px;
+    }
+
+    /* Each label + input pair */
+    .field {
+      margin-bottom: 18px;
+    }
+
+    .field label {
+      display: block;      
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #333333;
+    }
+
+    /* Styles shared by text inputs, dropdowns and textareas */
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #cccccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      color: #222222;
+      background-color: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Red border when a field is focused (clicked into) */
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: #c0392b;
+    }
+
+    .field textarea {
+      height: 100px;
+      resize: vertical; 
+    }
+
+    /* A row that puts TWO fields side by side */
+    .two-columns {
+      display: flex;
+      gap: 16px;
+    }
+
+    .two-columns .field {
+      flex: 1; /* each field takes equal space */
+    }
+
+    /* Blood type radio buttons — 8 squares in a row */
+    .blood-picker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Hide the actual radio circle — the label becomes the button */
+    .blood-picker input[type="radio"] {
+      display: none;
+    }
+
+    .blood-picker label {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 2px solid #cccccc;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #444444;
+    }
+
+
+    /* The big submit button at the bottom of a form */
+    .submit-btn {
+      width: 100%;
+      background-color: #c0392b;
+      color: #ffffff;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .submit-btn:hover {
+      background-color: #a93226;
+    }
+
+
+    /* 
+       TEAM CARDS  (About Us)
+    */
+    .team {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .team .card {
+      flex: 1;
+      min-width: 180px;
+      text-align: center;
+      padding: 28px 20px;
+      border: 1.5px solid #dddddd;
+      border-radius: 10px;
+    }
+
+    /* Round coloured circle with initials */
+    .team .card .avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background-color: #c0392b;
+      color: #ffffff;
+      font-size: 1.1rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+    }
+
+    .team .card h4 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .team .card p {
+      font-size: 0.85rem;
+      color: #777777;
+    }
+
+
+    /* 
+       CONTACT SECTION
+    */
+    .contact-layout {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    /* Left side — contact details */
+    .contact-details {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .contact-details h3 {
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+    }
+
+    /* One row of contact info: icon + text */
+    .contact-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 18px;
+      align-items: flex-start;
+    }
+
+    .contact-row .icon {
+      font-size: 1.3rem;
+      width: 36px;
+      text-align: center;
+      color: #c0392b;
+    }
+
+    .contact-row strong {
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .contact-row span {
+      font-size: 0.88rem;
+      color: #666666;
+    }
+
+    /* Right side — the message form */
+    .contact-form {
+      flex: 1;
+      min-width: 260px;
+    }
+
+
+    /* 
+       FOOTER
+    */
+    footer {
+      background-color: #111111;
+      color: #cccccc;
+      padding: 48px 30px 24px;
+    }
+
+    /* Four columns inside the footer */
+    .footer-columns {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      max-width: 960px;
+      margin: 0 auto 36px;
+    }
+
+    /* First column is wider than the others */
+    .footer-columns .col-wide {
+      flex: 2;
+      min-width: 200px;
+    }
+
+    .footer-columns .col {
+      flex: 1;
+      min-width: 120px;
+    }
+
+    .footer-columns .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .footer-columns p {
+      font-size: 0.88rem;
+      color: #aaaaaa;
+      line-height: 1.7;
+    }
+
+    .footer-columns h4 {
+      color: #ffffff;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-columns ul {
+      list-style: none;
+    }
+
+    .footer-columns ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-columns ul li a {
+      color: #aaaaaa;
+      font-size: 0.88rem;
+    }
+
+    .footer-columns ul li a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      max-width: 960px;
+      margin: 0 auto;
+      border-top: 1px solid #333333;
+      padding-top: 20px;
+      font-size: 0.82rem;
+      color: #777777;
+    }
+
+
+    /* 
+       SMALL SCREENS  (phones)
+       Rules inside @media only apply when the screen
+       is 650px wide or narrower.
+     */
+    @media (max-width: 650px) {
+      nav ul       { display: none; }         
+      .two-columns { flex-direction: column; } 
+      #home h1     { font-size: 2rem; }
+      .steps       { flex-direction: column; }
+      .footer-columns { flex-direction: column; }
+    }
